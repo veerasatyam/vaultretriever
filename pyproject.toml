@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vaultretriever"
+version = "0.1.0"
+description = "Non-interactive encrypted retrieval over an AES-GCM encrypted corpus with compact oblivious (bucketed) return, for local RAG"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "openfhe>=1.3",
+  "cryptography>=42",
+  "numpy>=1.26",
+  "fastapi>=0.110",
+  "uvicorn>=0.29",
+  "httpx>=0.27",
+  "streamlit>=1.35",
+]
+
+[project.optional-dependencies]
+embed = ["sentence-transformers>=3.0"]
+experiments = ["faiss-cpu>=1.8", "rank-bm25>=0.2.2", "scikit-learn>=1.4", "matplotlib>=3.8"]
+pdf = ["pypdf>=4"]
+llm = ["transformers>=4.44"]
+dev = ["pytest>=8"]
+
+[tool.setuptools.packages.find]
+include = ["vault*", "server*", "app*", "baselines*", "experiments*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

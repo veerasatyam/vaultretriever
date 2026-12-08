@@ -1,0 +1,14 @@
+openfhe>=1.3
+cryptography>=42
+numpy>=1.26
+fastapi>=0.110
+uvicorn>=0.29
+httpx>=0.27
+streamlit>=1.35
+sentence-transformers>=3.0
+faiss-cpu>=1.8
+rank-bm25>=0.2.2
+scikit-learn>=1.4
+matplotlib>=3.8
+pypdf>=4
+pytest>=8

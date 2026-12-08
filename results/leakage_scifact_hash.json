@@ -1,0 +1,99 @@
+{
+ "embedder": "hash",
+ "m": 10,
+ "n_victim": 1000,
+ "summary": {
+  "bow_ridge": {
+   "precision": 0.5317000000000001,
+   "recall": 0.15901484931316553,
+   "f1": 0.23740516341933593
+  },
+  "nn": {
+   "precision": 0.19333134920634923,
+   "recall": 0.055478302987621506,
+   "f1": 0.08410305044078821
+  },
+  "prior": {
+   "precision": 0.1332,
+   "recall": 0.0371359310355805,
+   "f1": 0.057095276961042885
+  }
+ },
+ "examples": [
+  {
+   "true_text": "in those who avoided sunshine. Vitamin D intakes required to maintain serum 25(OH)D concentrations of >37.5, >50, and >80 nmol/L in 97.5% of the sample were 19.9, 28.0, and 41.1 microg/d, respectively",
+   "recovered_words": [
+    "specific",
+    "may",
+    "also",
+    "studies",
+    "expression",
+    "high",
+    "based",
+    "age",
+    "gene",
+    "site"
+   ]
+  },
+  {
+   "true_text": "essential amino acid, these findings suggest that a physiological role of kynurenic acid is in directly linking metabolism to activity of NMDA and serotonergic circuits, which regulate a broad range o",
+   "recovered_words": [
+    "role",
+    "suggest",
+    "acid",
+    "findings",
+    "may",
+    "their",
+    "such",
+    "after",
+    "activity",
+    "mice"
+   ]
+  },
+  {
+   "true_text": "Cardiovascular risk factors in childhood and carotid artery intima-media thickness in adulthood: the Cardiovascular Risk in Young Finns Study.. CONTEXT Exposure to cardiovascular risk factors during c",
+   "recovered_words": [
+    "study",
+    "risk",
+    "between",
+    "during",
+    "may",
+    "levels",
+    "factors",
+    "used",
+    "among",
+    "objective"
+   ]
+  },
+  {
+   "true_text": "stage. This study lays the foundation for future pharmacological reprogramming approaches and provides a small-molecule condition for investigation of the mechanisms underlying the cardiac reprogrammi",
+   "recovered_words": [
+    "study",
+    "mechanisms",
+    "results",
+    "may",
+    "small",
+    "suggest",
+    "process",
+    "role",
+    "years",
+    "disease"
+   ]
+  },
+  {
+   "true_text": "the need to image three-dimensional (3D) structures relative to their biological context, such as the cellular membrane. We have developed a technique, termed superresolution by power-dependent active",
+   "recovered_words": [
+    "one",
+    "have",
+    "their",
+    "two",
+    "such",
+    "between",
+    "cell",
+    "activation",
+    "three",
+    "activity"
+   ]
+  }
+ ]
+}
